@@ -4,7 +4,6 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>27 Quick Win, Low‑Prep Ways to Integrate Tech</title>
-  <!-- Jazzy fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root{
@@ -129,9 +128,8 @@
   </header>
 
   <main>
-    <!-- QUICK STARTS FOR THE DAY -->
     <section id="quick">
-      <details open class="c1">
+      <details class="c1">
         <summary class="section-head"><span class="icon">🚀</span> QUICK STARTS FOR THE DAY <span class="count" data-count="quick">4</span></summary>
         <div class="inner">
           <div class="grid" data-group="quick">
@@ -165,7 +163,6 @@
       </details>
     </section>
 
-    <!-- CHECKS FOR UNDERSTANDING -->
     <section id="checks">
       <details class="c2">
         <summary class="section-head"><span class="icon">✅</span> CHECKS FOR UNDERSTANDING <span class="count" data-count="checks">4</span></summary>
@@ -201,7 +198,6 @@
       </details>
     </section>
 
-    <!-- COLLABORATION & DISCUSSION -->
     <section id="collab">
       <details class="c3">
         <summary class="section-head"><span class="icon">💬</span> COLLABORATION &amp; DISCUSSION <span class="count" data-count="collab">4</span></summary>
@@ -237,7 +233,6 @@
       </details>
     </section>
 
-    <!-- WRITING & CREATION -->
     <section id="writing">
       <details class="c4">
         <summary class="section-head"><span class="icon">✍️</span> WRITING &amp; CREATION <span class="count" data-count="writing">6</span></summary>
@@ -285,7 +280,6 @@
       </details>
     </section>
 
-    <!-- SEL SUPPORT -->
     <section id="sel">
       <details class="c5">
         <summary class="section-head"><span class="icon">💛</span> SEL SUPPORT <span class="count" data-count="sel">5</span></summary>
@@ -327,7 +321,6 @@
       </details>
     </section>
 
-    <!-- REFLECTION & EXIT TICKETS -->
     <section id="exit">
       <details class="c6">
         <summary class="section-head"><span class="icon">🎯</span> REFLECTION &amp; EXIT TICKETS <span class="count" data-count="exit">4</span></summary>
@@ -407,7 +400,8 @@
     resetBtn.addEventListener('click', ()=>{
       q.value = '';
       activityDetails.forEach(d=> d.style.display='');
-      sectionDetails.forEach((d,i)=> d.open = i===0); // keep the first section open by default
+      sectionDetails.forEach(d=> d.open = false); // Change: set all to false to keep it folded on reset
+      // sectionDetails.forEach((d,i)=> d.open = i===0); // Original: keep the first section open by default
       setCounts();
     });
 
